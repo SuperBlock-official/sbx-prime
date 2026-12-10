@@ -89,6 +89,15 @@ const { render, ROUTES } = await import(pathToFileURL(path.join(ssrOut, "entry-s
 // 3) Render every route; collect failures and fail the build on any.
 const pages = [];
 const failures = [];
+// The not-found page, served by nginx with a real 404 status (error_page).
+let notFoundPage = null;
+try {
+  const { html, seo } = render("/__sbx-not-found__");
+  if (!seo?.noindex || !/<h1[\s>]/.test(html)) throw new Error("404 page must be noindex with an <h1>");
+  notFoundPage = renderPage(tpl, html, seo);
+} catch (e) {
+  failures.push(`404 page: ${e.message}`);
+}
 for (const r of ROUTES) {
   try {
     const { html, seo } = render(r.path);
@@ -113,6 +122,7 @@ for (const p of pages) {
   await mkdir(dir, { recursive: true });
   await writeFile(path.join(dir, "index.html"), p.out, "utf8");
 }
+await writeFile(path.join(dist, "404.html"), notFoundPage, "utf8");
 
 // 4) Sitemap from the same inventory (indexable routes only).
 const today = new Date().toISOString().slice(0, 10);
