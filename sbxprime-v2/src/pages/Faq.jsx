@@ -45,6 +45,16 @@ export default function Faq() {
  <FaqAccordion items={cat.items} defaultOpen={ci === 0 ? 0 : -1} />
  </div>
  ))}
+ <div className="rounded-2xl border border-hairline bg-white p-6">
+ <h2 className="font-display text-sm font-bold uppercase tracking-[0.14em] text-brand-dark">Further reading</h2>
+ <ul className="mt-4 space-y-2 text-[15px] text-ink/70">
+ <li><a href="https://sbxtoken.com/learn/what-is-rwa-tokenization" target="_blank" rel="noopener" className="font-semibold text-brand-dark hover:underline">What is RWA tokenization?</a></li>
+ <li><a href="https://sbxtoken.com/learn/erc-3643-vs-erc-20" target="_blank" rel="noopener" className="font-semibold text-brand-dark hover:underline">ERC-3643 vs ERC-20</a></li>
+ </ul>
+ <p className="mt-4 text-[13px] leading-relaxed text-ink/55">
+ SBX Prime is part of the SUPERBLOCK ecosystem. The <a href="https://sbxtoken.com/" target="_blank" rel="noopener" className="font-semibold text-brand-dark hover:underline">$SBX token</a> is the ecosystem's ERC-20 utility token, used for fees, staking and governance. It is not a share in any property and gives no right to rent or yield; it is separate from the ERC-3643 property tokens SBX Prime issues.
+ </p>
+ </div>
  </div>
  </section>
  </>

@@ -78,6 +78,11 @@ export default function Footer() {
  <div>
  <p className="font-display text-xs font-bold uppercase tracking-[0.18em] text-ink/40">Powered by</p>
  <img src={superblock} alt="SUPERBLOCK" className="mt-4 h-7 w-auto" />
+ <p className="mt-6 font-display text-xs font-bold uppercase tracking-[0.18em] text-ink/40">Ecosystem</p>
+ <a href="https://sbxtoken.com/" target="_blank" rel="noopener" className="mt-3 inline-block text-sm text-ink/70 hover:text-brand-dark">$SBX Token</a>
+ <p className="mt-1 max-w-[16rem] text-[11px] leading-relaxed text-ink/45">
+ The SUPERBLOCK ecosystem utility token. Separate from SBX Prime property tokens.
+ </p>
  </div>
  </div>
 

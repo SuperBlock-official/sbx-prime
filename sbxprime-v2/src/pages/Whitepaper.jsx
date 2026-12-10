@@ -148,6 +148,12 @@ const SECTIONS = [
       "For holders who want to exit immediately rather than wait for a buyer, an instant-liquidity pool provides near-instant liquidity against asset tokens. The pool is funded by $SBX stakers: holders of the $SBX platform token stake $SBX into a property's, or a whole market's, liquidity pool. When an investor takes instant liquidity, they pay a 4% fee to withdraw against their tokens, and that fee is distributed pro-rata to the $SBX stakers who supplied the pool, so the people who provide liquidity earn from the people who use it. Pools are permissioned and coordinated by $SBX across the Superblock ecosystem.",
       "Liquidity pools and $SBX are on the roadmap, subject to regulatory approval; nothing here is an offer of $SBX.",
     ],
+    more: {
+      pre: "SBX Prime is part of the SUPERBLOCK ecosystem. The ",
+      link: "$SBX token",
+      href: "https://sbxtoken.com/",
+      post: " is the ecosystem's ERC-20 utility token, used for fees, staking and governance. It is not a share in any property and gives no right to rent or yield, and it is entirely separate from the ERC-3643 property tokens SBX Prime issues.",
+    },
     bullets: [
       ["Stake $SBX", "Holders stake the $SBX platform token into a London, or any other, liquidity pool."],
       ["Provide instant liquidity", "The pool lets any investor exit their square feet immediately, without waiting for a secondary buyer."],
@@ -201,6 +207,8 @@ const RELATED = [
   ["Trust & Security", "/trust"],
   ["Marketplace", "/invest"],
   ["FAQ", "/faq"],
+  ["What is RWA tokenization?", "https://sbxtoken.com/learn/what-is-rwa-tokenization"],
+  ["ERC-3643 vs ERC-20", "https://sbxtoken.com/learn/erc-3643-vs-erc-20"],
 ];
 
 function AnchorHeading({ id, n, children }) {
@@ -304,11 +312,17 @@ export default function Whitepaper() {
             </nav>
             <p className="mt-7 px-3 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-ink/40">Related</p>
             <nav className="mt-3 space-y-0.5">
-              {RELATED.map(([label, to]) => (
-                <Link key={to} to={to} className="block rounded-md px-3 py-1.5 text-[13px] text-ink/60 transition hover:bg-ink/[0.04] hover:text-ink">
-                  {label}
-                </Link>
-              ))}
+              {RELATED.map(([label, to]) =>
+                to.startsWith("http") ? (
+                  <a key={to} href={to} target="_blank" rel="noopener" className="block rounded-md px-3 py-1.5 text-[13px] text-ink/60 transition hover:bg-ink/[0.04] hover:text-ink">
+                    {label} <span aria-hidden="true">↗</span>
+                  </a>
+                ) : (
+                  <Link key={to} to={to} className="block rounded-md px-3 py-1.5 text-[13px] text-ink/60 transition hover:bg-ink/[0.04] hover:text-ink">
+                    {label}
+                  </Link>
+                )
+              )}
             </nav>
           </div>
         </aside>
@@ -348,6 +362,15 @@ export default function Whitepaper() {
                   {s.body.map((p, j) => (
                     <p key={j} className="text-[15px] leading-[1.75] text-ink/70">{p}</p>
                   ))}
+                  {s.more && (
+                    <p className="text-[15px] leading-[1.75] text-ink/70">
+                      {s.more.pre}
+                      <a href={s.more.href} target="_blank" rel="noopener" className="font-semibold text-brand-dark underline decoration-brand/40 underline-offset-2 hover:decoration-brand">
+                        {s.more.link}
+                      </a>
+                      {s.more.post}
+                    </p>
+                  )}
                 </div>
                 {s.table && (
                   <div className="mt-6 overflow-x-auto rounded-lg border border-hairline">

@@ -37,6 +37,12 @@
 - [Whitepaper](https://www.sbxprime.com/whitepaper): full structure, token standard, distribution mechanics, governance and risk factors.
 - [Pledge](https://www.sbxprime.com/register): choose a building and reserve an allocation.
 
+## Related sites
+
+- [$SBX Token](https://sbxtoken.com/): the official site of $SBX, the ERC-20 utility token of the SUPERBLOCK ecosystem (fees, staking, governance). $SBX is not a share in any SBX Prime property and gives no right to rent or yield; it is separate from the ERC-3643 property tokens SBX Prime issues.
+- [What is RWA tokenization?](https://sbxtoken.com/learn/what-is-rwa-tokenization)
+- [ERC-3643 vs ERC-20](https://sbxtoken.com/learn/erc-3643-vs-erc-20)
+
 ## Optional
 
 - [Privacy policy](https://www.sbxprime.com/privacy)
