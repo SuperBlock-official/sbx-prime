@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import Seo from "../lib/Seo";
+import Seo, { breadcrumb, SITE, ORG_ID } from "../lib/Seo";
 import { registerInterest } from "../lib/api";
 import { isPhone } from "../lib/validators";
 import PhoneField from "../components/PhoneField";
@@ -260,6 +260,21 @@ export default function Whitepaper() {
         title="Whitepaper | SBX Prime"
         description="The SBX Prime whitepaper: structure, ERC-3643 token standard, underwriting, USDC distribution mechanics, secondary-market and liquidity design ($SBX), governance, and risk factors."
         path="/whitepaper"
+        type="article"
+        jsonLd={[
+          breadcrumb([["Home", "/"], ["Whitepaper", "/whitepaper"]]),
+          {
+            "@context": "https://schema.org",
+            "@type": "TechArticle",
+            headline: "The SBX Prime whitepaper",
+            description: "Structure, the ERC-3643 token standard, underwriting, USDC distribution mechanics, liquidity design, governance and risk factors for SBX Prime.",
+            url: `${SITE}/whitepaper`,
+            inLanguage: "en-GB",
+            author: { "@id": ORG_ID },
+            publisher: { "@id": ORG_ID },
+            dateModified: "2026-12-10",
+          },
+        ]}
       />
 
       {/* ---------- docs top bar ---------- */}

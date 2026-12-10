@@ -38,12 +38,13 @@ export function Fx({ as: Tag = "div", delay = 0, scale = false, className = "", 
 }
 
 // eslint-disable-next-line no-unused-vars
-export function SectionHead({ eyebrow, title, lede, center = false }) {
+export function SectionHead({ eyebrow, title, lede, center = false, as: Heading = "h2" }) {
  // Eyebrow kickers removed; the square-foot mark is the consistent motif instead.
+ // Pass as="h1" when this is the page's main heading (one H1 per page).
  return (
  <Fx className={center ? "text-center" : ""}>
  <SqFtMark className={`h-6 w-6 text-brand ${center ? "mx-auto" : ""}`} />
- <h2 className="h-section mt-3">{title}</h2>
+ <Heading className="h-section mt-3">{title}</Heading>
  {lede && <p className={`lede ${center ? "mx-auto" : ""}`}>{lede}</p>}
  </Fx>
  );

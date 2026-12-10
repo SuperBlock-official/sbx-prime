@@ -80,6 +80,7 @@ export default function Verify() {
         title="Verify your account | SBX Prime"
         description="Create your SBX Prime account, set up two-factor authentication, and complete identity verification to access the full investor data room."
         path="/verify"
+        noindex
       />
 
       <section className="relative overflow-hidden">

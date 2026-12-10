@@ -22,7 +22,7 @@ export default function About() {
  <section className="relative overflow-hidden border-b border-hairline">
  <NodeBackground opacity={0.3} />
  <div className="shell relative grid items-center gap-10 py-12 lg:grid-cols-[1.05fr_1fr] lg:py-16">
- <SectionHead
+ <SectionHead as="h1"
  eyebrow="About"
  title="Institutional real estate, without the institution-sized ticket."
  lede="SBX Prime exists because the best buildings in the world were only ever available in $50M pieces. We cut them into square feet, without cutting the legal substance."

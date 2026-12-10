@@ -1,0 +1,43 @@
+# SBX Prime
+
+> SBX Prime, built by SUPERBLOCK, lets eligible investors outside the United States, the United Kingdom and the EEA/EU take fractional ownership of Central London commercial real estate from one square foot. Each building is held in its own English-law single-asset SPV, and ownership is represented by ERC-3643 identity-bound tokens on Base: one token equals one square foot equals one SPV share. Rent is distributed monthly in USDC.
+
+## Status
+
+- The Central London launch is open for pledges. A pledge reserves an allocation only: no KYC is required to pledge, no wallet is needed, and no funds move until the raise for that building closes. Identity verification (KYC/AML) and settlement happen at closing.
+- The seven launch buildings are properties currently being marketed for sale and targeted for acquisition. Each has its own prospectus.
+- Secondary-market trading is planned and not yet live.
+
+## Key facts
+
+- Unit: 1 token = 1 square foot = 1 share in the building's SPV.
+- Returns are quoted as two parts: a target rental yield (typically 6 to 7% a year, varying by building) plus capital appreciation potential (3 to 5% a year, based on Savills and JLL Central London forecasts). These are targets and forecasts, not guarantees. Capital is at risk.
+- Eligibility: offered only to eligible persons outside the US, UK and EEA/EU, through an offshore structure. Tokens are not offered as securities. Residents of excluded regions may register their details but receive no allocation.
+- Fees: 2.5% issuance fee included in the token price; 0.25% per transaction; 1.5% per secondary-market trade.
+- Contact: hello@sbxprime.com. 85 Great Portland Street, First Floor, London W1W 7LT, United Kingdom.
+
+## Launch buildings
+
+- [Grosvenor Gardens, Victoria & Belgravia, SW1](https://www.sbxprime.com/invest/grosvenor-gardens/prospectus): 18,036 sq ft Grade II listed office and residential, 125-year leasehold from the Grosvenor Estate.
+- [Threadneedle Street, City of London, EC2](https://www.sbxprime.com/invest/threadneedle-street/prospectus): 13,945 sq ft Grade A office, Grade II listed, single-let to 2034.
+- [Chiswell Street, City / Shoreditch, EC1](https://www.sbxprime.com/invest/chiswell-street/prospectus): 16,941 sq ft corner freehold, office, retail and leisure, multi-let.
+- [Vauxhall Bridge Road, Westminster, SW1V](https://www.sbxprime.com/invest/vauxhall-bridge-road/prospectus): 15,388 sq ft vacant freehold warehouse with office refurbishment or co-living optionality.
+- [Dover Street, Mayfair, W1](https://www.sbxprime.com/invest/dover-street/prospectus): 5,314 sq ft corner freehold, retail and residential, let to Sicis to September 2028.
+- [Conduit Street, Mayfair, W1S](https://www.sbxprime.com/invest/conduit-street/prospectus): 17,930 sq ft freehold retail building, single-let.
+- [Baker Street, Marylebone, W1U](https://www.sbxprime.com/invest/baker-street/prospectus): 6,135 sq ft mixed-use freehold, fully let.
+
+## Pages
+
+- [Home](https://www.sbxprime.com/): overview of the platform and the Central London launch.
+- [Marketplace](https://www.sbxprime.com/invest): all launch buildings and the global pipeline.
+- [How it works](https://www.sbxprime.com/how-it-works): the investor journey, from discovery and pledge to verification, ownership and monthly rent.
+- [Technology](https://www.sbxprime.com/technology): SPV structure, ERC-3643 tokens, USDC distributions and governance.
+- [Trust & security](https://www.sbxprime.com/trust): asset, platform and regulatory protections, independent valuation and the asset lifecycle.
+- [FAQ](https://www.sbxprime.com/faq): eligibility, pledging, tokens, distributions, custody and risk.
+- [Whitepaper](https://www.sbxprime.com/whitepaper): full structure, token standard, distribution mechanics, governance and risk factors.
+- [Pledge](https://www.sbxprime.com/register): choose a building and reserve an allocation.
+
+## Optional
+
+- [Privacy policy](https://www.sbxprime.com/privacy)
+- [Terms](https://www.sbxprime.com/terms)

@@ -17,7 +17,7 @@ export default function Dashboard() {
       <section className="relative overflow-hidden border-b border-hairline">
         <NodeBackground opacity={0.25} />
         <div className="shell relative py-12 lg:py-16">
-          <SectionHead
+          <SectionHead as="h1"
             center
             eyebrow="The investor console"
             title="Your whole portfolio, in one place."

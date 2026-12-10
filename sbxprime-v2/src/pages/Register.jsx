@@ -37,7 +37,7 @@ export default function Register() {
  <div className="shell relative grid gap-10 py-14 lg:grid-cols-[1.05fr_1fr]">
  {/* ---------- LEFT: property picker + selected asset details/images ---------- */}
  <div>
- <SectionHead
+ <SectionHead as="h1"
  eyebrow="Pledge"
  title="Choose a building. Reserve your square feet."
  lede="A pledge holds your place in a specific Central London asset. No KYC today, no wallet, no payment, verification and settlement happen at closing."

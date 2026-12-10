@@ -23,7 +23,7 @@ export default function HowItWorks() {
  <NodeBackground opacity={0.3} />
  <div className="shell relative py-12 lg:py-14">
  <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
- <SectionHead
+ <SectionHead as="h1"
  title="Five steps from browsing to a rent payment."
  lede="The full investor journey, built so that nothing irreversible happens until you've verified and the raise has closed."
  />

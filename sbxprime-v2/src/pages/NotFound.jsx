@@ -6,7 +6,7 @@ import { Fx } from "../components/ui";
 export default function NotFound() {
   return (
     <>
-      <Seo title="Page not found | SBX Prime" description="The page you're looking for doesn't exist." path="/404" />
+      <Seo title="Page not found | SBX Prime" description="The page you're looking for doesn't exist." path="/404" noindex />
       <section className="relative overflow-hidden">
         <NodeBackground opacity={0.3} />
         <div className="shell relative grid min-h-[70vh] place-items-center py-16 text-center">

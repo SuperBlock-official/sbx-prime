@@ -36,7 +36,7 @@ function ScrollToTop() {
  return null;
 }
 
-function PublicSite() {
+export function PublicSite() {
  return (
  <AssetsProvider>
  <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-lg focus:bg-ink focus:px-4 focus:py-2 focus:font-display focus:text-sm focus:font-bold focus:text-white">

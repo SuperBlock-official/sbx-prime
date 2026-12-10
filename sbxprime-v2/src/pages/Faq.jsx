@@ -28,7 +28,7 @@ export default function Faq() {
  <section className="relative overflow-hidden border-b border-hairline">
  <NodeBackground opacity={0.3} />
  <div className="shell relative grid items-center gap-10 py-16 lg:grid-cols-[1.1fr_0.9fr]">
- <SectionHead
+ <SectionHead as="h1"
  title="Asked and answered."
  lede="If it isn't covered here, email hello@sbxprime.com, a human replies."
  />

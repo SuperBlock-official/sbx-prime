@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -23,14 +23,14 @@
     <title>Tokenized Real Estate London | SBX Prime by SUPERBLOCK</title>
     <meta
       name="description"
-      content="Own institutional-grade London commercial real estate from one square foot. ERC-3643 security tokens, 6–7% rental yield plus 3–5% capital appreciation potential. For qualified investors."
+      content="Own institutional-grade Central London commercial real estate from one square foot. ERC-3643 tokens, a 6–7% target rental yield plus 3–5% capital appreciation potential. For eligible investors."
     />
 
     <!-- Open Graph / Twitter defaults (per-page values are refined by Seo.jsx) -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="SBX Prime" />
     <meta property="og:title" content="Tokenized Real Estate London | SBX Prime by SUPERBLOCK" />
-    <meta property="og:description" content="Own institutional-grade London commercial real estate from one square foot. ERC-3643 security tokens, monthly USDC rent, and a compliant secondary market." />
+    <meta property="og:description" content="Own institutional-grade Central London commercial real estate from one square foot, with ERC-3643 tokens and monthly USDC rent." />
     <meta property="og:image" content="https://www.sbxprime.com/og.jpg" />
     <meta property="og:url" content="https://www.sbxprime.com/" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -45,14 +45,33 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "SBX Prime",
-        "legalName": "SBX Prime by SUPERBLOCK",
-        "url": "https://www.sbxprime.com",
-        "logo": "https://www.sbxprime.com/logo.svg",
-        "parentOrganization": { "@type": "Organization", "name": "SUPERBLOCK" },
-        "description": "Institutional-grade tokenized real estate platform. Qualified investors own fractional shares of trophy commercial real estate via ERC-3643 security tokens.",
-        "sameAs": []
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.sbxprime.com/#organization",
+            "name": "SBX Prime",
+            "url": "https://www.sbxprime.com",
+            "logo": { "@type": "ImageObject", "url": "https://www.sbxprime.com/logo.svg", "width": 227, "height": 64 },
+            "email": "hello@sbxprime.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "85 Great Portland Street, First Floor",
+              "addressLocality": "London",
+              "postalCode": "W1W 7LT",
+              "addressCountry": "GB"
+            },
+            "parentOrganization": { "@type": "Organization", "name": "SUPERBLOCK", "url": "https://superblock.ai" },
+            "description": "Tokenized Central London commercial real estate. Eligible investors outside the US, UK and EEA/EU can pledge for fractional ownership from one square foot, through ERC-3643 tokens that represent shares in a single-asset SPV."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sbxprime.com/#website",
+            "url": "https://www.sbxprime.com",
+            "name": "SBX Prime",
+            "inLanguage": "en-GB",
+            "publisher": { "@id": "https://www.sbxprime.com/#organization" }
+          }
+        ]
       }
     </script>
   </head>

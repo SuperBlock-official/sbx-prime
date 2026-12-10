@@ -1,5 +1,5 @@
 import { useParams, Link } from "react-router-dom";
-import Seo from "../lib/Seo";
+import Seo, { breadcrumb, SITE, ORG_ID } from "../lib/Seo";
 import PledgeModule from "../components/PledgeModule";
 import NodeBackground from "../components/NodeBackground";
 import PushNotification from "../components/PushNotification";
@@ -122,6 +122,28 @@ export default function Prospectus() {
         description={`Investment prospectus for ${a.name} in ${a.neighbourhood}: ${a.size.toLocaleString()} sq ft. Financials, tenancy, valuation and gated document bank.`}
         path={`/invest/${a.slug}/prospectus`}
         image={`/og/${a.slug}.jpg`}
+        jsonLd={(() => {
+          // Rounded to ~1km, matching ApproxMap: the exact building isn't published.
+          const [lat, lng] = String(a.mapMarker || "").split(",").map((n) => Math.round(Number(n) * 100) / 100);
+          return [
+            breadcrumb([["Home", "/"], ["Marketplace", "/invest"], [a.name, `/invest/${a.slug}/prospectus`]]),
+            {
+              "@context": "https://schema.org",
+              "@type": "RealEstateListing",
+              name: `${a.name}, ${a.neighbourhood}`,
+              description: a.overview,
+              url: `${SITE}/invest/${a.slug}/prospectus`,
+              image: `${SITE}/og/${a.slug}.jpg`,
+              provider: { "@id": ORG_ID },
+              about: {
+                "@type": "Place",
+                name: a.name,
+                address: { "@type": "PostalAddress", addressLocality: "London", addressRegion: a.neighbourhood, addressCountry: "GB" },
+                ...(lat && lng ? { geo: { "@type": "GeoCoordinates", latitude: lat, longitude: lng } } : {}),
+              },
+            },
+          ];
+        })()}
       />
 
       {/* ---------- hero ---------- */}

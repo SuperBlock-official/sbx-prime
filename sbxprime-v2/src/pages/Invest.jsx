@@ -36,7 +36,7 @@ export default function Invest() {
  <section className="relative overflow-hidden border-b border-hairline">
  <NodeBackground opacity={0.3} />
  <div className="shell relative py-14 lg:py-14">
- <SectionHead
+ <SectionHead as="h1"
  eyebrow="Marketplace"
  title="One platform. The world's trophy markets."
  lede="Every asset follows the same standard: 1 token = 1 sq ft = 1 SPV share, returns quoted as rental yield plus capital appreciation."

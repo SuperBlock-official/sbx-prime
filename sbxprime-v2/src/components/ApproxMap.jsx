@@ -1,5 +1,4 @@
 import { useEffect, useRef } from "react";
-import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 
 /* Airbnb-style approximate-location map.
@@ -14,6 +13,11 @@ export default function ApproxMap({ marker, className = "" }) {
 
   useEffect(() => {
     if (!ref.current || mapRef.current) return;
+    let cancelled = false;
+    // Leaflet touches `window` on import, so load it in the browser only
+    // (keeps the build-time server render working, and off the main bundle).
+    import("leaflet").then(({ default: L }) => {
+    if (cancelled || !ref.current || mapRef.current) return;
     const [latRaw, lngRaw] = marker.split(",").map(Number);
     // round to ~2dp (~1.1km) so the centre is the district, not the door
     const lat = Math.round(latRaw * 100) / 100;
@@ -47,8 +51,11 @@ export default function ApproxMap({ marker, className = "" }) {
       fillOpacity: 0.14,
     }).addTo(map);
 
+    });
+
     return () => {
-      map.remove();
+      cancelled = true;
+      mapRef.current?.remove();
       mapRef.current = null;
     };
   }, [marker]);

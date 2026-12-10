@@ -6,6 +6,12 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["--prefix", "sbxprime-v2", "run", "dev"],
       "port": 3005
+    },
+    {
+      "name": "sbxprime-v2-prod",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "sbxprime-v2", "run", "preview", "--", "--port", "4173", "--strictPort"],
+      "port": 4173
     }
   ]
 }

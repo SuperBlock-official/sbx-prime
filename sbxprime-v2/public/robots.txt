@@ -1,4 +1,8 @@
+# SBX Prime. Every public page may be crawled, including by search engines
+# and AI search / assistant crawlers (Googlebot, Bingbot, GPTBot, OAI-SearchBot,
+# ClaudeBot, PerplexityBot and others). Only the API is excluded.
 User-agent: *
 Allow: /
+Disallow: /api/
 
 Sitemap: https://www.sbxprime.com/sitemap.xml
